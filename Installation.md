@@ -1,10 +1,6 @@
----
-id: installation
-title: Installation
----
+# Installation
 
-import Tabs from "@theme/Tabs";
-import TabItem from "@theme/TabItem";
+(as of 2024-12-21 these docs are copied from [driftctl docs](https://docs.driftctl.com/) without updates, hoping to get this project moving again)
 
 driftctl is available on Linux, macOS and Windows.
 
